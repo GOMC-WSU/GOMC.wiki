@@ -7,3 +7,17 @@ In order to start, you will need to have the following requirements:
 * CMake (version >= 3.8, `cmake --version` to find out)
 * CUDA Toolkit and a GPU that supports CUDA, if you are working on GPU implementation
 * Git
+
+# Build and run
+To build GOMC we have prepared `metamake.sh` which will create a `bin` directory and then compiles the code for you. To compile simply run
+
+    $ ./metamake.sh
+
+To run our code you can use one of our examples which can be found `[here](https://github.com/GOMC-WSU/GOMC_Examples)`.
+This example repository contain different ensembles, so please make sure you run the correct executable.
+
+    `GCMC` => `GOMC_<CPU|GPU>_GCMC`
+    `NVT` => `GOMC_<CPU|GPU>_NVT`
+    `NPT` => `GOMC_<CPU|GPU>_NPT`
+    `NPT_GEMC` and `NVT_GEMC` => `GOMC_<CPU|GPU>_GEMC`
+
