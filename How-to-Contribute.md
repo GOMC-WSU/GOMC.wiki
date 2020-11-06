@@ -21,3 +21,5 @@ This example repository contain different ensembles, so please make sure you run
     `NPT` => `GOMC_<CPU|GPU>_NPT`
     `NPT_GEMC` and `NVT_GEMC` => `GOMC_<CPU|GPU>_GEMC`
 
+# Testing
+To test our code, after the compilation is finished, please run `./test/test`.
