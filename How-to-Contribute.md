@@ -16,10 +16,10 @@ To build GOMC we have prepared `metamake.sh` which will create a `bin` directory
 To run our code you can use one of our examples which can be found [here](https://github.com/GOMC-WSU/GOMC_Examples).
 This example repository contain different ensembles, so please make sure you run the correct executable.
 
-    GCMC                  => GOMC_<CPU|GPU>_GCMC
-    NVT                   => GOMC_<CPU|GPU>_NVT
-    NPT                   => GOMC_<CPU|GPU>_NPT
-    NPT_GEMC and NVT_GEMC => GOMC_<CPU|GPU>_GEMC
+    GCMC           => GOMC_<CPU|GPU>_GCMC
+    NVT            => GOMC_<CPU|GPU>_NVT
+    NPT            => GOMC_<CPU|GPU>_NPT
+    <NPT|NVT>_GEMC => GOMC_<CPU|GPU>_GEMC
 
 # Testing
 To test our code, after the compilation is finished, please run `./bin/GOMC_Test`.
