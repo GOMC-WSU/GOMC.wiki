@@ -13,7 +13,7 @@ To build GOMC we have prepared `metamake.sh` which will create a `bin` directory
 
     $ ./metamake.sh
 
-To run our code you can use one of our examples which can be found `[here](https://github.com/GOMC-WSU/GOMC_Examples)`.
+To run our code you can use one of our examples which can be found [here](https://github.com/GOMC-WSU/GOMC_Examples).
 This example repository contain different ensembles, so please make sure you run the correct executable.
 
     `GCMC` => `GOMC_<CPU|GPU>_GCMC`
